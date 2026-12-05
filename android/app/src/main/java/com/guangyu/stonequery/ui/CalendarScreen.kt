@@ -48,6 +48,8 @@ import com.guangyu.stonequery.StoneType
 import com.guangyu.stonequery.ui.theme.BlackStone
 import com.guangyu.stonequery.ui.theme.GoldDeep
 import com.guangyu.stonequery.ui.theme.RedStone
+import com.guangyu.stonequery.ui.theme.RedStoneDeep
+import com.guangyu.stonequery.ui.theme.Sky
 import com.guangyu.stonequery.ui.theme.TextSubLight
 import java.time.LocalDate
 import java.time.YearMonth
