@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 深蓝夜空背景圆 + 暖金烛光落石 -->
+    <path
+        android:fillColor="#F5C96B"
+        android:pathData="M54,30 C58,36 62,40 62,46 A10,10 0 1,1 46,46 C46,40 50,36 54,30 Z" />
+    <path
+        android:fillColor="#F5C96B"
+        android:pathData="M46,52 C46,60 62,60 62,52 C62,57 46,57 46,52 Z" />
+    <path
+        android:fillColor="#8FB8E8"
+        android:pathData="M30,74 L78,74 L72,86 L36,86 Z" />
+    <path
+        android:fillColor="#6A93C4"
+        android:pathData="M38,74 L70,74 L66,82 L42,82 Z" />
+    <path
+        android:fillColor="#E05B5B"
+        android:pathData="M49,66 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#E05B5B"
+        android:pathData="M59,70 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+</vector>

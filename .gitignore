@@ -1,0 +1,27 @@
+# Android
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/keystore/
+android/captures/
+*.jks
+*.keystore
+*.apk
+*.aab
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 生成的图片与产物
+calendar_*.png
+*.log
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+.vscode/
